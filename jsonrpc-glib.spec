@@ -8,7 +8,7 @@
 
 Name:           jsonrpc-glib
 Version:	3.44.2
-Release:	4
+Release:	5
 Summary:        A JSON-RPC library for GLib
 Group:		System/Libraries
 
