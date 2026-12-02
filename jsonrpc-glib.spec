@@ -8,12 +8,12 @@
 
 Name:           jsonrpc-glib
 Version:	3.44.2
-Release:	5
+Release:	6
 Summary:        A JSON-RPC library for GLib
 Group:		System/Libraries
 
 License:        LGPLv2+
-URL:            https://git.gnome.org/browse/jsonrpc-glib/
+URL:            https://gitlab.gnome.org/GNOME/jsonrpc-glib
 Source0:        https://download.gnome.org/sources/%{name}/%{url_ver}/%{name}-%{version}.tar.xz
 
 BuildRequires:  pkgconfig(gi-docgen)
